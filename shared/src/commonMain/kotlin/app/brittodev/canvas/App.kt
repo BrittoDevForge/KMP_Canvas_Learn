@@ -15,6 +15,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import app.brittodev.canvas.canvasElements.AnalogClockCanvas
 import app.brittodev.canvas.canvasElements.CallButtonCanvas
 import app.brittodev.canvas.canvasElements.CircularBatteryRingCanvas
 import app.brittodev.canvas.canvasElements.CircularVolumeKnob
@@ -46,7 +47,8 @@ fun App() {
         contentAlignment = Alignment.Center
     ) {
 
-        CircularBatteryRingCanvas()
+        AnalogClockCanvas()
+//        CircularBatteryRingCanvas()
 //        RadarScannerCanvas()
 //        FingerprintScannerComposable()
 //        MusicControllerCanvas()
