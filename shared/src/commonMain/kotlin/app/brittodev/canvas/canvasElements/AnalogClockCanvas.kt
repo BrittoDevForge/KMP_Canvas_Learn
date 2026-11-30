@@ -45,16 +45,17 @@ fun AnalogClockCanvas(
     val hour = currentTime.hour
     val minute = currentTime.minute
     val second = currentTime.second
+    val nano = currentTime.nano
 
     val secondAngle = second * 6f
     val minuteAngel = minute * 6f
-    val hourAngle = ((hour%12) * 30f) + (minute * (30f/60f))
+    val hourAngle = ((hour % 12) * 30f) + (minute * (30f / 60f))
 
     Canvas(
         modifier = Modifier.size(500.dp).background(color = Color.Black)
     ) {
         val strokeWidth = 10f
-        val outerCircleRadius = size.minDimension / 2f - strokeWidth/2f
+        val outerCircleRadius = size.minDimension / 2f - strokeWidth / 2f
 
         drawCircle(
             color = Color.DarkGray,

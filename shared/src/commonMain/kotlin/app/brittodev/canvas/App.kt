@@ -21,6 +21,7 @@ import app.brittodev.canvas.canvasElements.CircularBatteryRingCanvas
 import app.brittodev.canvas.canvasElements.CircularVolumeKnob
 import app.brittodev.canvas.canvasElements.FingerprintScannerComposable
 import app.brittodev.canvas.canvasElements.MusicControllerCanvas
+import app.brittodev.canvas.canvasElements.MusicVisualizerCanvas
 import app.brittodev.canvas.canvasElements.RadarScannerCanvas
 import app.brittodev.canvas.canvasElements.ToggleButtonCanvas
 
@@ -46,8 +47,8 @@ fun App() {
             },
         contentAlignment = Alignment.Center
     ) {
-
-        AnalogClockCanvas()
+        MusicVisualizerCanvas()
+//        AnalogClockCanvas()
 //        CircularBatteryRingCanvas()
 //        RadarScannerCanvas()
 //        FingerprintScannerComposable()
