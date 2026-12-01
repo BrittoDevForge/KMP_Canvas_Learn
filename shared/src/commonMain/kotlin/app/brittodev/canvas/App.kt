@@ -18,6 +18,7 @@ import androidx.compose.ui.unit.dp
 import app.brittodev.canvas.canvasElements.AnalogClockCanvas
 import app.brittodev.canvas.canvasElements.CallButtonCanvas
 import app.brittodev.canvas.canvasElements.CircularBatteryRingCanvas
+import app.brittodev.canvas.canvasElements.CircularLoadingIndicatorCanvas
 import app.brittodev.canvas.canvasElements.CircularVolumeKnob
 import app.brittodev.canvas.canvasElements.FingerprintScannerComposable
 import app.brittodev.canvas.canvasElements.MusicControllerCanvas
@@ -47,7 +48,8 @@ fun App() {
             },
         contentAlignment = Alignment.Center
     ) {
-        MusicVisualizerCanvas()
+        CircularLoadingIndicatorCanvas()
+//        MusicVisualizerCanvas()
 //        AnalogClockCanvas()
 //        CircularBatteryRingCanvas()
 //        RadarScannerCanvas()
