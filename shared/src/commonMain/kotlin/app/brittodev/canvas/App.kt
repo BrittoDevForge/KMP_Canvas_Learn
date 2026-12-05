@@ -26,6 +26,7 @@ import app.brittodev.canvas.canvasElements.MusicControllerCanvas
 import app.brittodev.canvas.canvasElements.MusicVisualizerCanvas
 import app.brittodev.canvas.canvasElements.RadarScannerCanvas
 import app.brittodev.canvas.canvasElements.ToggleButtonCanvas
+import app.brittodev.canvas.canvasElements.WifiSignalCanvas
 
 @Composable
 @Preview(
@@ -49,7 +50,8 @@ fun App() {
             },
         contentAlignment = Alignment.Center
     ) {
-        AnimatedWaveLoaderCanvas()
+        WifiSignalCanvas()
+//        AnimatedWaveLoaderCanvas()
 //        CircularLoadingIndicatorCanvas()
 //        MusicVisualizerCanvas()
 //        AnalogClockCanvas()
